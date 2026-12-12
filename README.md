@@ -65,3 +65,13 @@ character sequences, not reliable German or answers. No chat, persistent memory,
 API, transformer, GPU training or production model is implemented yet.
 Next: compare against a frequency baseline, enlarge the original corpus, then
 implement a context window and hidden layer with gradient checks.
+
+## Dokumentationsabgleich (12.12.2026)
+
+**Repository-Zweck:** Projekt 14 · Micro AI — Eigenes kleines Zeichen-Sprachmodell von Grund auf: lokales Training, Softmax, Gradientenprüfungen und Textgenerierung ohne fertiges LLM.
+
+**Erfasste Sprachen:** Python. Der Dateibaum enthält 8 Dateien. Dies ist eine Bestandsaufnahme, kein Build- oder Laufzeitnachweis.
+
+**Plattformen:** Die oben dokumentierten Ziele und Einschränkungen bleiben maßgeblich; keine pauschale Flutter-Migration oder zusätzliche Plattformfreigabe.
+
+**Website/Hosting:** Keine Homepage in den Repository-Metadaten eingetragen; bestehende Hosting-Angaben oben bleiben maßgeblich.
